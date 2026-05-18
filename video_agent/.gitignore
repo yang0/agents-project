@@ -1,0 +1,20 @@
+# 视频项目输出（体积大，不提交）
+projects/*/output/
+projects/*/working/
+projects/*/assets/
+
+# 环境变量
+.env
+.env.local
+
+# 系统文件
+Thumbs.db
+.DS_Store
+
+# Node
+node_modules/
+
+# HyperFrames
+*.mp4
+*.webm
+.hyperframes/cache/
